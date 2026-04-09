@@ -1,15 +1,98 @@
-div {
-  width: 400px;
-  height: 400px;
-  background-color: cornflowerblue;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.divclass {
-  background-color: aliceblue;
-  width: 600px;
+:root {
+  --bg: #0a0a0a;
+  --surface: #111111;
+  --border: #222222;
+  --border-hover: #333333;
+  --text-primary: #e8e8e6;
+  --text-secondary: #888880;
+  --accent: #c8c8c0;
+  --btn-hover-bg: #1a1a1a;
+  --btn-active-bg: #242424;
+  --radius: 6px;
 }
 
-#divid {
-  background-color: brown;
-  width: 800px;
+html,
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.5rem;
+}
+
+h1 {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+fieldset {
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+legend {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0 0.4rem;
+}
+
+input[type="button"] {
+  background: transparent;
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 13px;
+  padding: 0.35rem 0.85rem;
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    color 0.15s;
+  letter-spacing: 0.01em;
+}
+
+input[type="button"]:hover {
+  background: var(--btn-hover-bg);
+  border-color: var(--border-hover);
+  color: var(--text-primary);
+}
+
+input[type="button"]:active {
+  background: var(--btn-active-bg);
+  transform: scale(0.98);
+}
+
+tableau-viz {
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: block;
+  flex: 1;
 }
