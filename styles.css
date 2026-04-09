@@ -1,0 +1,15 @@
+div {
+  width: 400px;
+  height: 400px;
+  background-color: cornflowerblue;
+}
+
+.divclass {
+  background-color: aliceblue;
+  width: 600px;
+}
+
+#divid {
+  background-color: brown;
+  width: 800px;
+}
